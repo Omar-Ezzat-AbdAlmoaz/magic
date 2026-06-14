@@ -1,0 +1,312 @@
+{
+  "canonical_legal_corpus": {
+    "dataset_name": "canonical_legal_corpus",
+    "overall_status": "PASS",
+    "rows_validated": 23068,
+    "checks": {
+      "schema_compliance": {
+        "status": "PASS",
+        "checks": [],
+        "missing_required_fields": [],
+        "field_type_issues": []
+      },
+      "missing_fields": {
+        "status": "PASS",
+        "total_cells": 369088,
+        "missing_cells": 0,
+        "missing_ratio": 0.0,
+        "threshold": 0.05,
+        "detail": "Missing fields: 0/369088 (0.00%) — threshold: 5%"
+      },
+      "empty_text": {
+        "status": "PASS",
+        "total_text_fields": 23068,
+        "empty_text_count": 0,
+        "empty_ratio": 0.0,
+        "threshold": 0.01,
+        "detail": "Empty texts: 0/23068 (0.00%) — threshold: 1%"
+      },
+      "duplicates": {
+        "status": "PASS",
+        "duplicate_checks": {
+          "chunk_id": {
+            "status": "PASS",
+            "duplicate_count": 0,
+            "duplicate_ratio": 0.0,
+            "threshold": 0.02,
+            "detail": "No duplicates found"
+          },
+          "document_id": {
+            "status": "INFO",
+            "duplicate_count": 19120,
+            "duplicate_ratio": 0.8289,
+            "threshold": 0.02,
+            "detail": "19120 duplicate document_id values (82.89%), threshold: 2%. Sample: ['cf868318130c841133b36ee55cce3ad9', 'a64cc226824f7b5930e4d756d5181cc3', '6534e8293a6b698ea67326c01f23da4a', 'e2e1506028d6086bfb8583b01df28f2a', '637a9d6d59f65fabca83195853935ad9'] (document_id is a grouping key, duplicates expected)"
+          }
+        }
+      },
+      "arabic_validity": {
+        "status": "PASS",
+        "total_checked": 23068,
+        "valid_count": 21281,
+        "valid_ratio": 0.9225,
+        "threshold": 0.7,
+        "invalid_samples": [
+          {
+            "row_index": 30,
+            "text_preview": "المادة 101 منه هى \"1\" اللوم \"2\" الاحالة الى المعاش \"3\" العزل من الوظيفة مع الحرمان من كل او بعض المع"
+          },
+          {
+            "row_index": 46,
+            "text_preview": "المادة 48 من القانون ، اذا قام الدليل على ادانة المخالف المحال اليها او الحكم ببراءته اذا ثبت لها غي"
+          },
+          {
+            "row_index": 86,
+            "text_preview": "المادة 10 و"
+          },
+          {
+            "row_index": 157,
+            "text_preview": "ما يخرج عن اختصاص المحكمة التاديبية الطعن رقم 0955 لسنة 12 مكتب فنى 19 صفحة رقم 125 بتاريخ 02-02-197"
+          },
+          {
+            "row_index": 171,
+            "text_preview": "المادة 23 من اللائحة لم تعالج سوى الحال التى يكون فيها النقل من جهة الى اخرى تستقل كل منهما بلجنة لش"
+          }
+        ],
+        "detail": "Arabic text validity: 21281/23068 (92.3%) valid — threshold: 70%"
+      },
+      "chunk_integrity": {
+        "status": "PASS",
+        "checks": [
+          {
+            "check": "orphaned_chunks",
+            "status": "PASS",
+            "detail": "All parent_chunk_id references are valid"
+          }
+        ]
+      }
+    },
+    "thresholds_used": {
+      "max_missing_fields_ratio": 0.05,
+      "max_empty_text_ratio": 0.01,
+      "max_duplicate_ratio": 0.02,
+      "min_arabic_text_ratio": 0.7
+    }
+  },
+  "legal_chunks": {
+    "dataset_name": "legal_chunks",
+    "overall_status": "WARN",
+    "rows_validated": 19120,
+    "checks": {
+      "schema_compliance": {
+        "status": "PASS",
+        "checks": [],
+        "missing_required_fields": [],
+        "field_type_issues": []
+      },
+      "missing_fields": {
+        "status": "PASS",
+        "total_cells": 305920,
+        "missing_cells": 0,
+        "missing_ratio": 0.0,
+        "threshold": 0.05,
+        "detail": "Missing fields: 0/305920 (0.00%) — threshold: 5%"
+      },
+      "empty_text": {
+        "status": "PASS",
+        "total_text_fields": 19120,
+        "empty_text_count": 0,
+        "empty_ratio": 0.0,
+        "threshold": 0.01,
+        "detail": "Empty texts: 0/19120 (0.00%) — threshold: 1%"
+      },
+      "duplicates": {
+        "status": "PASS",
+        "duplicate_checks": {
+          "chunk_id": {
+            "status": "PASS",
+            "duplicate_count": 0,
+            "duplicate_ratio": 0.0,
+            "threshold": 0.02,
+            "detail": "No duplicates found"
+          },
+          "document_id": {
+            "status": "INFO",
+            "duplicate_count": 17667,
+            "duplicate_ratio": 0.924,
+            "threshold": 0.02,
+            "detail": "17667 duplicate document_id values (92.40%), threshold: 2%. Sample: ['cf868318130c841133b36ee55cce3ad9', 'a64cc226824f7b5930e4d756d5181cc3', '6534e8293a6b698ea67326c01f23da4a', 'e2e1506028d6086bfb8583b01df28f2a', '637a9d6d59f65fabca83195853935ad9'] (document_id is a grouping key, duplicates expected)"
+          }
+        }
+      },
+      "arabic_validity": {
+        "status": "PASS",
+        "total_checked": 19120,
+        "valid_count": 17333,
+        "valid_ratio": 0.9065,
+        "threshold": 0.7,
+        "invalid_samples": [
+          {
+            "row_index": 27,
+            "text_preview": "المادة 101 منه هى \"1\" اللوم \"2\" الاحالة الى المعاش \"3\" العزل من الوظيفة مع الحرمان من كل او بعض المع"
+          },
+          {
+            "row_index": 43,
+            "text_preview": "المادة 48 من القانون ، اذا قام الدليل على ادانة المخالف المحال اليها او الحكم ببراءته اذا ثبت لها غي"
+          },
+          {
+            "row_index": 83,
+            "text_preview": "المادة 10 و"
+          },
+          {
+            "row_index": 150,
+            "text_preview": "ما يخرج عن اختصاص المحكمة التاديبية الطعن رقم 0955 لسنة 12 مكتب فنى 19 صفحة رقم 125 بتاريخ 02-02-197"
+          },
+          {
+            "row_index": 161,
+            "text_preview": "المادة 23 من اللائحة لم تعالج سوى الحال التى يكون فيها النقل من جهة الى اخرى تستقل كل منهما بلجنة لش"
+          }
+        ],
+        "detail": "Arabic text validity: 17333/19120 (90.7%) valid — threshold: 70%"
+      },
+      "chunk_integrity": {
+        "status": "WARN",
+        "checks": [
+          {
+            "check": "orphaned_chunks",
+            "status": "WARN",
+            "orphaned_count": 19120,
+            "sample_orphaned": [
+              {
+                "row_index": 0,
+                "chunk_id": "1d3ae7b0b78fbb729ba705058b23f64e",
+                "missing_parent": "cf868318130c841133b36ee55cce3ad9"
+              },
+              {
+                "row_index": 1,
+                "chunk_id": "c71ce017c926c72aefdf92ac527a4154",
+                "missing_parent": "cf868318130c841133b36ee55cce3ad9"
+              },
+              {
+                "row_index": 2,
+                "chunk_id": "b214b80df02428d094ee3980a2276649",
+                "missing_parent": "cf868318130c841133b36ee55cce3ad9"
+              },
+              {
+                "row_index": 3,
+                "chunk_id": "660030629fdf9c2c4ea6c473e80b3920",
+                "missing_parent": "cf868318130c841133b36ee55cce3ad9"
+              },
+              {
+                "row_index": 4,
+                "chunk_id": "1bca9badbb50024d28946929835a7faa",
+                "missing_parent": "cf868318130c841133b36ee55cce3ad9"
+              }
+            ],
+            "detail": "19120 chunks reference non-existent parents"
+          }
+        ]
+      }
+    },
+    "thresholds_used": {
+      "max_missing_fields_ratio": 0.05,
+      "max_empty_text_ratio": 0.01,
+      "max_duplicate_ratio": 0.02,
+      "min_arabic_text_ratio": 0.7
+    }
+  },
+  "training_source": {
+    "dataset_name": "training_source",
+    "overall_status": "PASS",
+    "rows_validated": 23068,
+    "checks": {
+      "schema_compliance": {
+        "status": "PASS",
+        "checks": [],
+        "missing_required_fields": [],
+        "field_type_issues": []
+      },
+      "missing_fields": {
+        "status": "PASS",
+        "total_cells": 253748,
+        "missing_cells": 0,
+        "missing_ratio": 0.0,
+        "threshold": 0.05,
+        "detail": "Missing fields: 0/253748 (0.00%) — threshold: 5%"
+      },
+      "empty_text": {
+        "status": "PASS",
+        "total_text_fields": 23068,
+        "empty_text_count": 0,
+        "empty_ratio": 0.0,
+        "threshold": 0.01,
+        "detail": "Empty texts: 0/23068 (0.00%) — threshold: 1%"
+      },
+      "duplicates": {
+        "status": "PASS",
+        "duplicate_checks": {
+          "chunk_id": {
+            "status": "PASS",
+            "duplicate_count": 0,
+            "duplicate_ratio": 0.0,
+            "threshold": 0.02,
+            "detail": "No duplicates found"
+          },
+          "document_id": {
+            "status": "INFO",
+            "duplicate_count": 19120,
+            "duplicate_ratio": 0.8289,
+            "threshold": 0.02,
+            "detail": "19120 duplicate document_id values (82.89%), threshold: 2%. Sample: ['cf868318130c841133b36ee55cce3ad9', 'a64cc226824f7b5930e4d756d5181cc3', '6534e8293a6b698ea67326c01f23da4a', 'e2e1506028d6086bfb8583b01df28f2a', '637a9d6d59f65fabca83195853935ad9'] (document_id is a grouping key, duplicates expected)"
+          }
+        }
+      },
+      "arabic_validity": {
+        "status": "PASS",
+        "total_checked": 23068,
+        "valid_count": 21281,
+        "valid_ratio": 0.9225,
+        "threshold": 0.7,
+        "invalid_samples": [
+          {
+            "row_index": 30,
+            "text_preview": "المادة 101 منه هى \"1\" اللوم \"2\" الاحالة الى المعاش \"3\" العزل من الوظيفة مع الحرمان من كل او بعض المع"
+          },
+          {
+            "row_index": 46,
+            "text_preview": "المادة 48 من القانون ، اذا قام الدليل على ادانة المخالف المحال اليها او الحكم ببراءته اذا ثبت لها غي"
+          },
+          {
+            "row_index": 86,
+            "text_preview": "المادة 10 و"
+          },
+          {
+            "row_index": 157,
+            "text_preview": "ما يخرج عن اختصاص المحكمة التاديبية الطعن رقم 0955 لسنة 12 مكتب فنى 19 صفحة رقم 125 بتاريخ 02-02-197"
+          },
+          {
+            "row_index": 171,
+            "text_preview": "المادة 23 من اللائحة لم تعالج سوى الحال التى يكون فيها النقل من جهة الى اخرى تستقل كل منهما بلجنة لش"
+          }
+        ],
+        "detail": "Arabic text validity: 21281/23068 (92.3%) valid — threshold: 70%"
+      },
+      "chunk_integrity": {
+        "status": "PASS",
+        "checks": [
+          {
+            "check": "orphaned_chunks",
+            "status": "PASS",
+            "detail": "All parent_chunk_id references are valid"
+          }
+        ]
+      }
+    },
+    "thresholds_used": {
+      "max_missing_fields_ratio": 0.05,
+      "max_empty_text_ratio": 0.01,
+      "max_duplicate_ratio": 0.02,
+      "min_arabic_text_ratio": 0.7
+    }
+  }
+}

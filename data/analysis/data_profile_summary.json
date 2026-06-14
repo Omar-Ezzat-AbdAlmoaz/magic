@@ -1,0 +1,39 @@
+{
+  "pipeline_version": "v2.0",
+  "timestamp": "2026-06-09T11:54:34.936834",
+  "fr3on_rows": 5230,
+  "dataflare_rows": 2434,
+  "fr3on_columns": [
+    "id",
+    "instruction",
+    "input",
+    "output",
+    "system",
+    "category",
+    "subcategory",
+    "difficulty",
+    "metadata"
+  ],
+  "dataflare_columns": [
+    "law_name",
+    "categories",
+    "text",
+    "tokens"
+  ],
+  "fr3on_unique_laws": 3,
+  "dataflare_unique_laws": 1997,
+  "dataflare_unique_categories": 171,
+  "dataflare_total_article_markers": 20442,
+  "fr3on_legal_domains": {
+    "criminal_law": 4975,
+    "general_law": 255
+  },
+  "dataflare_duplicates_removed": {
+    "unhashable_columns": [
+      "categories"
+    ],
+    "hashable_columns_duplicates": 342
+  },
+  "fr3on_no_missing_values": true,
+  "dataflare_no_missing_values": true
+}
